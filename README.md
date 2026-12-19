@@ -92,6 +92,13 @@ int main(void) {
 }
 ```
 
+## Credits & Related Projects
+
+- [ilyakurdyukov/actions_flash](https://github.com/ilyakurdyukov/actions_flash) & [kilicdev/actions_flash](https://github.com/kilicdev/actions_flash) — ADFU loader (`actions_dump` / `adfus.bin`), NAND dumping, and ATJ2127 research
+- [nfd/atj2127decrypt](https://github.com/nfd/atj2127decrypt) — ATJ2127 firmware decryption utilities
+- [Suber/PD196_ATJ2127](https://github.com/Suber/PD196_ATJ2127) — ATJ2127 / US212A documentation archive
+- [Rockbox `atjboottool`](https://github.com/Rockbox/rockbox/tree/master/utils/atj2137/atjboottool) — Actions `.fw` container tools
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
