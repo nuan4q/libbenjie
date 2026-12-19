@@ -1,6 +1,6 @@
 # libbenjie
 
-![Benjie S5 running bare-metal Hello World via libbenjie](docs/hello_world.jpg)
+![Benjie S5 running bare-metal Hello World via libbenjie](docs/hero_clean.jpg)
 
 Bare-metal C SDK for the **Benjie S5** MP3 player (**Actions Semiconductor ATJ2127**, MIPS32/MIPS16e little-endian).
 
